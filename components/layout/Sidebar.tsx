@@ -31,6 +31,18 @@ const navItems = [
       </svg>
     ),
   },
+  {
+    label: 'Organize',
+    href: '/organize',
+    icon: (
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <rect x="1" y="1" width="6" height="6" rx="1.5" stroke="currentColor" strokeWidth="1.5"/>
+        <rect x="9" y="1" width="6" height="3" rx="1" stroke="currentColor" strokeWidth="1.5"/>
+        <rect x="9" y="7" width="6" height="2" rx="1" stroke="currentColor" strokeWidth="1.5"/>
+        <rect x="1" y="10" width="14" height="5" rx="1.5" stroke="currentColor" strokeWidth="1.5"/>
+      </svg>
+    ),
+  },
 ]
 
 const bottomItems = [
