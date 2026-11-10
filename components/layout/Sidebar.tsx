@@ -31,6 +31,15 @@ const navItems = [
       </svg>
     ),
   },
+  {
+    label: 'Creative Tracker',
+    href: '/tracker',
+    icon: (
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M2 13V9M6 13V5M10 13V7M14 13V3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
+      </svg>
+    ),
+  },
 ]
 
 const bottomItems = [
